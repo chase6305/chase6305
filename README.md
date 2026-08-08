@@ -23,4 +23,4 @@ My goal is to build intelligent robots that can **perceive, understand, learn, a
 
 ### 🔧 Interests
 
-`Robotics` · `Embodied AI` · `VLA` · `Robot Learning` · `Computer Vision` · `Motion Planning` · `Robot Control` · `Foundation Models`
+`Robotics` · `Embodied AI` · `VLA` · `Robot Learning` · `Computer Vision` · `Motion Planning` · `Robot Control`
