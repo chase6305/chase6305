@@ -9,6 +9,7 @@ Hello! I am <a href="https://chase6305.github.io/">Chase</a>
 
 I build software for robot perception, planning, and control. My background spans mechanical engineering, robotics, and AI.
 
+- **Perception** — Image and point cloud processing, 3D pose estimation, and surface normal estimation.
 - **Motion control** — Robot kinematics, task planning, path planning, trajectory planning and optimization, model predictive control (MPC), and whole-body control (WBC).
 - **Teleoperation** — Real-time human-to-robot motion retargeting and demonstration collection.
 - **Simulation** — Simulation engine development, robot modeling, and controller testing.
