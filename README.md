@@ -5,22 +5,27 @@ Hello! I am <a href="https://chase6305.github.io/">Chase</a>
 <img height="30px" src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430">
 </h1>
 
-## 🤖 Robotics Engineer | Embodied AI | Vision-Language-Action (VLA)
+## 🤖 Robotics Engineer | Embodied AI
 
-> Building the bridge between physical robots and intelligent foundation models.
+I build robotics software that connects what a robot sees with how it moves. My background is in mechanical engineering, robotics, and AI.
 
-I am a robotics engineer with a background in **mechanical engineering, robotics, and artificial intelligence**.
+I've worked on hardware design and system integration, developed motion planning and trajectory optimization algorithms, and contributed to simulation engines and robot control libraries.
 
-My experience spans the full robotics stack, including **computer vision, image processing, motion planning, trajectory optimization, robot control, calibration, simulation, and robotic system development**.
+### 🦾 Current work
 
-I have contributed to the development of **self-built simulation engines and robot motion control libraries**, with hands-on experience from hardware design and system integration to algorithms and software infrastructure.
+I'm exploring **Robot Use Agent (RUA)** with a focus on how an agent can turn a task description into a sequence of robot actions and use sensor feedback to adjust its next move.
 
-Currently, I focus on **VLA data processing, large-scale robot dataset construction, and foundation model pre-training for embodied AI**.
+I also build large-scale robot datasets and work on pre-training models for embodied AI, including vision-language-action (VLA) models.
 
-My goal is to build intelligent robots that can **perceive, understand, learn, and interact with the real world**.
+### 📐 Robot and camera calibration
+
+- **Hand–eye calibration** — Estimate the transform between a camera and the robot for both wrist-mounted and fixed cameras.
+- **[Kinematic calibration](https://github.com/chase6305/KinematicCalibration)** — Estimate joint axis geometry and joint offsets, then validate the model on held-out poses.
+- **[Joint zero calibration](https://github.com/chase6305/PointZeroCal)** — Estimate joint zero offsets by touching a fixed point with the tool tip from different arm configurations.
+- **[Depth-based calibration](https://github.com/chase6305/OmniCalibration)** — Use depth observations of the robot itself to estimate camera extrinsics, depth scale, and joint offsets in single- and dual-arm setups.
 
 ---
 
 ### 🔧 Interests
 
-`Robotics` · `Embodied AI` · `VLA` · `Robot Learning` · `Computer Vision` · `Motion Planning` · `Robot Control`
+`Robotics` · `Embodied AI` · `Robot Learning` · `Computer Vision` · `Calibration` · `Motion Planning` · `Robot Control`
