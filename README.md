@@ -9,7 +9,7 @@ Hello! I am <a href="https://chase6305.github.io/">Chase</a>
 
 I build software for robot perception, planning, and control. My background spans mechanical engineering, robotics, and AI.
 
-- **Motion control** — Trajectory optimization, model predictive control (MPC), and whole-body control (WBC).
+- **Motion control** — Robot kinematics, task planning, path planning, trajectory planning and optimization, model predictive control (MPC), and whole-body control (WBC).
 - **Reinforcement learning** — Humanoid motion tracking with learned world models in simulation.
 - **Calibration** — Hand–eye calibration, robot kinematics, joint zero offsets, camera extrinsics, and depth scale.
 - **Embodied AI** — Robot Use Agent (RUA), robot datasets, and model pre-training, including VLA models.
