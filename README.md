@@ -17,6 +17,12 @@ I'm exploring **Robot Use Agent (RUA)** with a focus on how an agent can turn a 
 
 I also build large-scale robot datasets and work on pre-training models for embodied AI, including vision-language-action (VLA) models.
 
+### 🦿 Motion control and reinforcement learning
+
+- **Motion planning** — I use [HolisticMotion](https://github.com/chase6305/HolisticMotion) to solve inverse kinematics, check for collisions, and generate trajectories for robot arms.
+- **Motion control** — In [WholeBodyX](https://github.com/chase6305/WholeBodyX), I combine model predictive control (MPC) with whole-body control (WBC) to coordinate humanoid movements. I also work on replanning after disturbances in dual-arm systems.
+- **Reinforcement learning** — In my [SuperMimic reproduction](https://github.com/chase6305/SuperMimic-Reproduced), I train policies with a learned world model and evaluate how well a simulated Unitree G1 follows walking and jumping motions in MuJoCo.
+
 ### 📐 Robot and camera calibration
 
 - **Hand–eye calibration** — Estimate the transform between a camera and the robot for both wrist-mounted and fixed cameras.
@@ -28,4 +34,4 @@ I also build large-scale robot datasets and work on pre-training models for embo
 
 ### 🔧 Interests
 
-`Robotics` · `Embodied AI` · `Robot Learning` · `Computer Vision` · `Calibration` · `Motion Planning` · `Robot Control`
+`Robotics` · `Embodied AI` · `Robot Learning` · `Computer Vision` · `Calibration` · `Motion Planning` · `Motion Control` · `Reinforcement Learning`
